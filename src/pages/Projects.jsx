@@ -60,7 +60,7 @@ export default function Projects() {
 
 
         {/* Search Bar */}
-        <div className="mb-8">
+        <div className="mb-10">
 
           <input
             type="text"
@@ -70,16 +70,19 @@ export default function Projects() {
               setSearch(e.target.value)
             }
             className="
-              w-full
-              p-5
-              rounded-2xl
-              border
-              outline-none
-              text-lg
-              focus:ring-2
-              focus:ring-black
-            "
-          />
+w-full
+px-5
+py-4
+border
+border-gray-300
+rounded-2xl
+outline-none
+bg-white
+transition-all
+focus:ring-2
+focus:ring-black
+focus:border-black
+"    ></input>   
 
         </div>
 
@@ -103,37 +106,37 @@ export default function Projects() {
 
             filteredProjects.length > 0 ?
 
-            filteredProjects.map((project) => (
+              filteredProjects.map((project) => (
 
-              <ProjectCard
-                key={project.id}
-                project={project}
-              />
+                <ProjectCard
+                  key={project.id}
+                  project={project}
+                />
 
-            ))
+              ))
 
-            :
+              :
 
-            <div className="
+              <div className="
               col-span-full
               text-center
               py-20
             ">
 
-              <h2 className="
+                <h2 className="
                 text-4xl
                 font-bold
                 mb-4
               ">
-                No Project Found
-              </h2>
+                  No Project Found
+                </h2>
 
 
-              <p className="text-gray-500">
-                Try searching with another keyword.
-              </p>
+                <p className="text-gray-500">
+                  Try searching with another keyword.
+                </p>
 
-            </div>
+              </div>
 
           }
 

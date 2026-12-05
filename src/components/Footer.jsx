@@ -93,9 +93,6 @@ export default function Footer() {
         {/* Bottom */}
         <div className="mt-12 pt-8 border-t border-gray-500/20 flex flex-col md:flex-row justify-between items-center gap-5">
 
-          <p className="text-gray-500">
-            © 2025 StudioX. All Rights Reserved.
-          </p>
 
 
           {/* Back to Top */}

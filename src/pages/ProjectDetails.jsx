@@ -42,16 +42,22 @@ export default function ProjectDetails() {
 
 
         <motion.h1
-          initial={{y:50, opacity:0}}
-          whileInView={{y:0, opacity:1}}
-          className="text-6xl font-bold mb-8"
-        >
+  initial={{ y: 50, opacity: 0 }}
+  whileInView={{ y: 0, opacity: 1 }}
+  className="
+    text-5xl
+    md:text-7xl
+    font-bold
+    tracking-tight
+    mb-12
+  "
+>
           {project.title}
         </motion.h1>
 
 
         {/* Info */}
-        <div className="grid md:grid-cols-4 gap-5 mb-16">
+        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
 
           <Info title="Category" value={project.category}/>
           <Info title="Location" value={project.location}/>
@@ -62,12 +68,18 @@ export default function ProjectDetails() {
 
 
         {/* Story */}
-        <div className="max-w-3xl">
+        <div className="max-w-4xl">
           <h2 className="text-3xl font-bold mb-6">
             Project Story
           </h2>
 
-          <p className="text-gray-600 text-lg leading-relaxed">
+          <p
+  className="
+    text-lg
+    leading-9
+    text-gray-600
+  "
+>
             {project.description}
           </p>
         </div>
@@ -99,18 +111,42 @@ export default function ProjectDetails() {
 }
 
 
-function Info({title, value}) {
+function Info({ title, value }) {
   return (
-    <div className="border p-6 rounded-3xl">
-
-      <p className="text-gray-500 mb-2">
+    <div
+      className="
+        bg-white
+        border
+        border-gray-200
+        rounded-3xl
+        p-6
+        min-h-[120px]
+        flex
+        flex-col
+        justify-center
+      "
+    >
+      <p
+        className="
+          text-sm
+          uppercase
+          tracking-wider
+          text-gray-500
+          mb-3
+        "
+      >
         {title}
       </p>
 
-      <h3 className="text-xl font-bold">
+      <h3
+        className="
+          text-xl
+          font-semibold
+          break-words
+        "
+      >
         {value}
       </h3>
-
     </div>
   );
 }

@@ -171,10 +171,17 @@ export default function Contact() {
         </h2>
 
 
-        <form className="
-          grid 
-          gap-6
-        ">
+    <form
+  className="
+    bg-gray-50
+    border
+    border-gray-200
+    rounded-[32px]
+    p-10
+    space-y-5
+    shadow-sm
+  "
+>
 
           <input
             type="text"
@@ -218,33 +225,37 @@ export default function Contact() {
           />
 
 
-          <textarea
-            rows="7"
-            placeholder="Tell us about your vision..."
-            className="
-              border
-              p-5
-              rounded-2xl
-              outline-none
-              focus:ring-2
-              focus:ring-black
-            "
-          />
+          className="
+w-full
+px-5
+py-4
+border
+border-gray-300
+rounded-2xl
+bg-white
+outline-none
+transition-all
+focus:ring-2
+focus:ring-black
+focus:border-black
+"
 
 
           <button
-            className="
-              bg-black 
-              text-white
-              py-5
-              rounded-2xl
-              text-lg
-              hover:opacity-80
-              transition
-            "
-          >
-            Send Inquiry
-          </button>
+  className="
+    w-full
+    bg-black
+    text-white
+    py-4
+    rounded-2xl
+    text-lg
+    font-semibold
+    hover:bg-gray-800
+    transition-all
+  "
+>
+  Send Inquiry
+</button>
 
         </form>
 
