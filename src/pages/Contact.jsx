@@ -225,20 +225,24 @@ export default function Contact() {
           />
 
 
-          className="
-w-full
-px-5
-py-4
-border
-border-gray-300
-rounded-2xl
-bg-white
-outline-none
-transition-all
-focus:ring-2
-focus:ring-black
-focus:border-black
-"
+         <textarea
+  rows="7"
+  placeholder="Tell us about your vision..."
+  className="
+    w-full
+    px-5
+    py-4
+    border
+    border-gray-300
+    rounded-2xl
+    bg-white
+    outline-none
+    transition-all
+    focus:ring-2
+    focus:ring-black
+    focus:border-black
+  "
+/>
 
 
           <button
